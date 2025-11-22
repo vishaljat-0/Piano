@@ -1,0 +1,51 @@
+.piano {
+  width: 560px;
+  height: 260px;
+  margin: 40px auto;
+  position: relative;
+  display: flex;
+}
+
+.white-key {
+  width: 80px;
+  height: 260px;
+  background: white;
+  border: 1px solid #aaa;
+  border-bottom: 6px solid #777;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: Arial;
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.08s ease;
+}
+.white-key:active {
+  transform: translateY(5px);
+  background: #eee;
+  border-bottom: 2px solid #555;
+}
+
+.black-key {
+  width: 50px;
+  height: 160px;
+  background: black;
+  position: absolute;
+  top: 0;
+  z-index: 5;
+  border-radius: 0 0 6px 6px;
+  color: white;
+  font-size: 13px;
+  padding-bottom: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.08s ease;
+}
+.black-key:active {
+  transform: translateY(5px);
+  background: #222;
+}/*# sourceMappingURL=style.css.map */

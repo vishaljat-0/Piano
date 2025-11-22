@@ -1,0 +1,61 @@
+$piano-width: 560px;
+$white-width: 80px;
+$white-height: 260px;
+
+$black-width: 50px;
+$black-height: 160px;
+
+.piano {
+  width: $piano-width;
+  height: $white-height;
+  margin: 40px auto;
+  position: relative;
+  display: flex;
+}
+
+.white-key {
+  width: $white-width;
+  height: $white-height;
+  background: white;
+  border: 1px solid #aaa;
+  border-bottom: 6px solid #777;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: Arial;
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.08s ease;
+
+  &:active {
+    transform: translateY(5px);
+    background: #eee;
+    border-bottom: 2px solid #555;
+  }
+}
+
+// BLACK KEYS
+.black-key {
+  width: $black-width;
+  height: $black-height;
+  background: black;
+  position: absolute;
+  top: 0;
+  z-index: 5;
+  border-radius: 0 0 6px 6px;
+  color: white;
+  font-size: 13px;
+  padding-bottom: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.08s ease;
+
+  &:active {
+    transform: translateY(5px);
+    background: #222;
+  }
+}
